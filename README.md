@@ -29,5 +29,11 @@ B.Tech CSE Graduate | AI & Quantum Computing Researcher | IoT Developer | Publis
 - **Quantum Hybrid AI for Early Brain and Lung Cancer Detection System** — ICCET 2026 (Under Review)
 
 ## 🔗 Connect With Me
-- LinkedIn: linkedin.com/in/abhiram-s-nair-689b74367
-- ORCID: orcid.org/0009-0008-1426-8418
+- 💼 [LinkedIn](https://www.linkedin.com/in/abhiram-s-nair-689b74367)
+- 🔬 [ORCID](https://orcid.org/0009-0008-1426-8418)
+- 📧 abhiramsnair0547@gmail.com
+
+## 🏆 Achievements
+- 🎤 IEEE Conference Presenter — ICCET 2026, Chennai
+- 🧪 TCS NQT Advanced Coding — Solved 6/7 test cases in C
+- 📰 Published in IJRASET (Impact Factor: 7.429)
